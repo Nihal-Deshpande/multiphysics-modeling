@@ -1,0 +1,10 @@
+# Python packages for the scripts, the tests and the build tools.
+# Exact versions of the last full build (tools/build_versions.py compares the
+# running environment with these pins and warns on a difference).
+# Install: python3 -m pip install -r requirements.txt
+# Also needed: GNU Octave 8.4 (or MATLAB), TeX Live 2023 with latexmk,
+# poppler-utils (pdftotext, pdfinfo). See Dockerfile.
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+pytest==9.1.1

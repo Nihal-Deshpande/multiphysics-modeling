@@ -1,0 +1,7 @@
+# Lower bounds: the oldest versions the scripts are written for. Only the
+# exact pins in requirements.txt are tested; printed numbers that depend on
+# solver defaults (adaptive step counts) may differ with other versions.
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.9
+pytest>=8.0
